@@ -16,7 +16,7 @@ app.use(cors());
 app.use(express.json({ limit: "100kb" }));
 
 app.get("/api/health", (_request, response) => {
-  response.json({ status: "ok", service: "6D Technology billing API" });
+  response.json({ status: "ok", service: "Technology Billing Dashboard billing API" });
 });
 
 app.get("/api/billing/overview", (_request, response) => {

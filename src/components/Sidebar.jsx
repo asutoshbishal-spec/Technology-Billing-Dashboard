@@ -13,7 +13,7 @@ export default function Sidebar({ open, onNavigate }) {
   return (
     <aside className={`sidebar-shell fixed inset-y-0 left-0 z-30 flex w-[248px] -translate-x-full flex-col bg-[#19162e] px-4 py-6 text-[#c9c4da] md:translate-x-0 ${open ? "sidebar-open" : ""}`}>
       <div className="mb-9 flex items-center gap-3 px-2">
-        <img className="brand-logo h-auto w-full" src="/brand-logo.svg" alt="6D Technology — Billing operations" />
+        <img className="brand-logo h-auto w-full" src="/brand-logo.svg" alt="Technology Billing Dashboard — Billing operations" />
       </div>
 
       <div className="mb-3 px-3 text-[10px] font-bold uppercase tracking-[.14em] text-[#827b9d]">Workspace</div>
@@ -41,7 +41,7 @@ export default function Sidebar({ open, onNavigate }) {
         <p className="mt-2 text-[10px] text-[#a9a3bd]">82% usage allowance consumed</p>
       </div>
       <div className="mt-5 flex items-center gap-3 border-t border-[#393252] pt-4">
-        <div className="grid h-9 w-9 place-items-center rounded-full bg-[#e5dcff] text-xs font-extrabold tracking-tight text-[#4c3b82]">6D</div>
+        <div className="grid h-9 w-9 place-items-center rounded-full bg-[#e5dcff] text-xs font-extrabold tracking-tight text-[#4c3b82]">TB</div>
         <div>
           <p className="text-xs font-semibold text-[#f5f2ff]">Billing administrator</p>
           <p className="mt-0.5 text-[10px] font-semibold text-[#c4b5fd]">Finance team</p>

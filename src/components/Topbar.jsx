@@ -161,7 +161,7 @@ export default function Topbar({ title, onMenuClick }) {
         </div>
         <div className="hidden h-8 w-px bg-slate-200 sm:block" />
         <div className="hidden text-right sm:block">
-          <div className="text-xs font-semibold text-ink">6D Corporation LTD</div>
+          <div className="text-xs font-semibold text-ink">Technology Billing Dashboard</div>
           <div className="mt-0.5 text-[10px] text-slate-400">Finance team</div>
         </div>
       </div>

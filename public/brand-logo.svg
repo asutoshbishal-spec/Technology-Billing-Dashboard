@@ -34,7 +34,7 @@
     <circle cx="12" cy="63" r="1.2" fill="#67e8f9"/>
     <circle cx="59" cy="62" r="1" fill="#a78bfa"/>
   </g>
-  <text x="84" y="34" fill="#fff" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="23" font-weight="750" letter-spacing="-.8">6D Technology</text>
-  <text x="85" y="53" fill="#aaa4c1" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="9" font-weight="600" letter-spacing="1.45">BILLING OPERATIONS</text>
+  <text x="84" y="34" fill="#fff" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="750" letter-spacing="-.3">Technology Billing Dashboard</text>
+  <text x="85" y="53" fill="#aaa4c1" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="9" font-weight="600" letter-spacing="1.45">BILLING &amp; INVOICE OPERATIONS</text>
   <rect x="85" y="62" width="88" height="2.5" rx="1.25" fill="url(#holo-color)"/>
 </svg>

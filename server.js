@@ -132,7 +132,7 @@ async function handleApi(request, response, url) {
   const database = await readDatabase();
 
   if (route === "/api/health" && method === "GET") {
-    return sendJson(response, 200, { status: "ok", service: "6D Technology demo API" });
+    return sendJson(response, 200, { status: "ok", service: "Technology Billing Dashboard demo API" });
   }
   if (route === "/api/dashboard" && method === "GET") {
     const dashboard = getDashboard(database);
@@ -172,7 +172,7 @@ async function handleApi(request, response, url) {
     const csv = [header, ...lines].map(row => row.map(escapeCsv).join(",")).join("\r\n");
     response.writeHead(200, {
       "content-type": "text/csv; charset=utf-8",
-      "content-disposition": 'attachment; filename="6d-telecom-invoices.csv"',
+      "content-disposition": 'attachment; filename="technology-billing-dashboard-invoices.csv"',
       "x-content-type-options": "nosniff"
     });
     response.end(csv);
@@ -258,7 +258,7 @@ const server = http.createServer(async (request, response) => {
 });
 
 server.listen(port, host, () => {
-  console.log(`6D Technology demo is running at http://localhost:${port}`);
+  console.log(`Technology Billing Dashboard demo is running at http://localhost:${port}`);
   console.log(`Database file: ${dataFile}`);
   if (host === "0.0.0.0") console.log("To allow access from your network, use this machine's LAN address and port.");
 });

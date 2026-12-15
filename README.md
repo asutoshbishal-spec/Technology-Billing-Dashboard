@@ -1,5 +1,4 @@
-# cmp-billing-and-invoice-mfe
-
+# Technology Billing Dashboard
 Billing operations dashboard built with React, Vite, Tailwind CSS, Recharts, and an Express mock API.
 
 ## Requirements
